@@ -113,3 +113,10 @@ The previous documentation declared MIT, but no LICENSE file is present in this 
 ---
  
 For questions, issues, or contributions, please open an issue on GitHub or contact Mohammad Yamen at yamenmohamad@tabrizu.ac.ir.
+
+## Related research
+
+- [Artificial-Neural-Network-Analysis-Using-Statistical-Approaches](https://github.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches) — Statistical analysis and evaluation of neural networks.
+- [Attention-Based-Multi-Asset-Forecasting-with-News-Driven-Criteria](https://github.com/yamenetoo/Attention-Based-Multi-Asset-Forecasting-with-News-Driven-Criteria) — Text representations and temporal forecasting research.
+
+If these tools are useful in your work, consider starring the relevant repository and sharing reproducible feedback.
