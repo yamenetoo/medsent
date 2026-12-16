@@ -4,7 +4,7 @@ Authors:   **Mohammad Yamen AL-Mohamad**
 
 Contact: yamenmohamad@tabrizu.ac.ir  
 
-This repository contains the official implementation of the methodology and experiments described in the thesis chapter *"Methodology and Experimental Results"*. The `medsent` package provides a modular, reproducible pipeline for predicting patient sentiment from free‑text medication reviews using a wide range of machine learning and deep learning models, including ensembles and transformer‑based architectures.
+This repository contains the official implementation of the methodology and experiments described in the thesis chapter *"Methodology and Experimental Results"*. The `medsent` package contains components of a planned modular pipeline for predicting patient sentiment from free‑text medication reviews using a wide range of machine learning and deep learning models, including ensembles and transformer‑based architectures.
 
 ---
 
@@ -44,7 +44,7 @@ source venv/bin/activate  # Linux/macOS
 pip install -r requirements.txt
 ```
 
-This installs all necessary libraries: `numpy`, `pandas`, `scikit-learn`, `nltk`, `gensim`, `tensorflow`, `xgboost`, `matplotlib`, `seaborn`, `transformers`, `torch`.
+The requirements file lists dependencies including: `numpy`, `pandas`, `scikit-learn`, `nltk`, `gensim`, `tensorflow`, `xgboost`, `matplotlib`, `seaborn`, `transformers`, `torch`.
 
 ---
 
